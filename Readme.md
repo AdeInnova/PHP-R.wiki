@@ -1,4 +1,4 @@
-This projects is licensed as **MIT + File**.
+This project is licensed as **MIT + File**.
 
 We intend to provide a Framework for interacting **PHP with R-Project**, _via Webservices_.
 
